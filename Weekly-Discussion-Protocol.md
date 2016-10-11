@@ -1,5 +1,5 @@
 ## First Announcement
-At 12PM EDT, make an @everyone announcement in #general. Include, if any:
+On a given Monday, at 12PM EDT, make an @everyone announcement in #general. Include, if any:
 - Announcements in and around TechMasters, special upcoming events
 - Highlights from last week or in recent days
 - Last week's blog, if available
