@@ -10,4 +10,4 @@ In the same message, kick off the weekly discussion by announcing its title or t
 The next day, make a @here announcement linking to the original post, reminding everyone the discussion lasts all week. If the discussion in #general trails off, just make some regular posts to keep everyone focused on the topic.
 
 ## Blog
-The Sunday of that week marks the end of the discussion. If you haven't already, assign the Medium story to one of our writers. Once written and published, announce it on the following Monday. Don't forget to Tweet everything!
+The Sunday of that week marks the end of the discussion. If you haven't already, assign the Medium story to one of our writers. All stories are logged in [Times](https://github.com/TechnologyMasters/technologymasters.github.io/projects/1). Once written and published, announce it on the following Monday. Don't forget to Tweet everything!
