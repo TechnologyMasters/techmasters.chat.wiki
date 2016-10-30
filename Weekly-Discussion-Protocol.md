@@ -11,3 +11,16 @@ The next day, make a @here announcement linking to the original post, reminding 
 
 ## Blog
 The Sunday of that week marks the end of the discussion. If you haven't already, assign the Medium story to one of our writers. All stories are logged in [Times](https://github.com/TechnologyMasters/technologymasters.github.io/projects/1). Once written and published, announce it on the following Monday. Don't forget to Tweet everything!
+
+## Slack Archive
+Note, when using SlackArchive and searching for the beginning of a discussion such as
+
+```
+http://techmasters.slackarchive.io/general/nodejs%20es6%20es7/1453128594.003556/1474900752.003003/1471637884003841/
+``` 
+
+just replace the search string with `-` and you'll have 
+
+```
+http://techmasters.slackarchive.io/general/-/1453128594.003556/1474900752.003003/1471637884003841/
+```
