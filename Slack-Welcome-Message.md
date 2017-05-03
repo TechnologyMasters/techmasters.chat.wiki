@@ -14,4 +14,6 @@ Please make sure you abide by our code of conduct, which you can read here: http
 
 Now :wave: at everybody and tell us what you're working on? what you're looking to learn and most importantly: 
 
-*do you like pineapples?* :pineapple: 
+**do you like pineapples?** :pineapple: 
+
+> side note: also don't forget to sign up for our newsletter: https://digest.techmasters.chat/ and join our meetup group: https://www.meetup.com/tech-masters-toronto/
